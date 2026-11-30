@@ -1,0 +1,4 @@
+# Installed by Vercel for the Python function in api/.
+fastapi>=0.115,<1.0
+# [default] pulls the yt-dlp-ejs challenge scripts needed for full YouTube support.
+yt-dlp[default]>=2026.11.23
